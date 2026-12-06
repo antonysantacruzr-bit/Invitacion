@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Renato Favian | Mi primer añito</title>
+
+    <link rel="stylesheet" href="invitacion.css">
+    <script src="invitacion.js" defer></script>
+</head>
+
+<body>
+
+    <!-- PORTADA DE BIENVENIDA -->
+    <section id="portada" class="portada">
+
+        <div class="nube n1">☁</div>
+        <div class="nube n2">☁</div>
+
+        <p>¡Una gran aventura está por comenzar!</p>
+
+        <img class="personajes"
+             src="imagenes/imagen4.png"
+             alt="Bluey y su familia">
+
+        <h1>Renato Favian</h1>
+
+        <p>¡Mi primer añito!</p>
+
+        <button id="abrir" class="sobre"
+                aria-label="Abrir invitación">
+            <span>💌</span>
+            Abrir invitación
+        </button>
+
+    </section>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main id="invitacion" hidden>
+
+        <!-- MÚSICA -->
+        <button id="sonido"
+                class="sonido"
+                aria-label="Activar música"
+                aria-pressed="false">
+            ♫
+        </button>
+
+        <audio id="musica"
+               src="musica/bluey.mp3"
+               loop
+               preload="none">
+        </audio>
+
+
+        <!-- PRESENTACIÓN -->
+        <header class="hero">
+
+            <div class="nube n1">☁</div>
+            <div class="nube n2">☁</div>
+
+            <div class="globos" aria-hidden="true">
+                🎈 🎈
+            </div>
+
+            <p class="etiqueta">¡ESTÁS INVITADO!</p>
+
+            <img class="personajes"
+                 src="imagenes/Imagen5.webp"
+                 alt="El mundo de Bluey">
+
+            <div class="foto">
+
+                <img src="imagenes/renato.jpg"
+                     alt="Renato Favian"
+                     id="foto">
+
+                <span id="fotoAlternativa" hidden>
+                    🐾
+                </span>
+
+                <b>1</b>
+
+            </div>
+
+            <h1>Renato<br>Favian</h1>
+
+            <h2>¡Mi primer añito!</h2>
+
+            <p>
+                Un año de sonrisas, juegos y mucho amor.
+                <br>
+                ¡Ven a celebrar conmigo!
+            </p>
+
+            <img class="imagen-cumple"
+                 src="imagenes/Imagen1.png"
+                 alt="Mi primer cumpleaños">
+
+        </header>
+
+
+        <!-- FECHA Y CUENTA REGRESIVA -->
+        <section class="tarjeta">
+
+            <h2>¡La gran aventura!</h2>
+
+            <p>
+                Bluey, Bingo y yo te esperamos
+                para celebrar un día muy especial.
+            </p>
+
+            <div class="fecha">
+                <span>DICIEMBRE</span>
+                <strong>26</strong>
+                <span>SÁBADO · 2026</span>
+            </div>
+
+            <p>🕡 6:30 p. m.</p>
+
+            <h3>¿Cuánto falta para mi fiesta?</h3>
+
+            <div class="contador" role="timer">
+
+                <div>
+                    <strong id="dias">00</strong>
+                    Días
+                </div>
+
+                <div>
+                    <strong id="horas">00</strong>
+                    Horas
+                </div>
+
+                <div>
+                    <strong id="minutos">00</strong>
+                    Min
+                </div>
+
+                <div>
+                    <strong id="segundos">00</strong>
+                    Seg
+                </div>
+
+            </div>
+
+            <p id="mensajeFecha"></p>
+
+        </section>
+
+
+        <!-- UBICACIÓN -->
+        <section class="tarjeta lugar">
+
+            <img class="imagen-paisaje"
+                 src="imagenes/imagen2.png"
+                 alt="La casa de Bluey">
+
+            <div class="emoji">📍</div>
+
+            <h2>¿Dónde será?</h2>
+
+            <p>
+                Pueblo Nuevo K-22
+                <br>
+                Al costado del estadio.
+            </p>
+
+            <a class="boton"
+               href="https://www.google.com/maps/search/?api=1&amp;query=Pueblo+Nuevo+K-22+al+costado+del+estadio+Peru"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                📍 Ver ubicación
+
+            </a>
+
+        </section>
+
+
+        <!-- CONFIRMACIÓN DE ASISTENCIA -->
+        <section class="tarjeta asistencia">
+
+            <img class="imagen-fiesta"
+                 src="imagenes/imagen3.png"
+                 alt="Bluey y Bingo celebrando">
+
+            <h2>¡Celebremos juntos!</h2>
+
+            <p>
+                Me encantará compartir contigo
+                este día lleno de juegos,
+                alegría y mucha diversión.
+            </p>
+
+            <a class="boton whatsapp"
+               href="https://wa.me/51941124318?text=Hola%2C%20confirmo%20mi%20asistencia%20al%20primer%20cumplea%C3%B1os%20de%20Renato%20Favian."
+               target="_blank"
+               rel="noopener noreferrer">
+
+                📲 Confirmar asistencia
+
+            </a>
+
+        </section>
+
+
+        <!-- DESPEDIDA -->
+        <footer>
+
+            <img class="imagen-despedida"
+                 src="imagenes/imagen4.png"
+                 alt="Familia de Bluey">
+
+            <h2>¡No faltes!</h2>
+
+            <p>Será una aventura inolvidable.</p>
+
+            <strong>Renato Favian</strong>
+
+            <p>Con mucho cariño, mi familia.</p>
+
+            <p>🐾 💙 🐾</p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- EFECTOS -->
+    <div id="confeti" aria-hidden="true"></div>
+
+    <div id="aviso" role="status"></div>
+
+</body>
+</html>

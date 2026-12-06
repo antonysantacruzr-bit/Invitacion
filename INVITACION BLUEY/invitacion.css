@@ -1,0 +1,688 @@
+
+/* =========================================
+   INVITACIÓN BLUEY - RENATO FAVIAN
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+    --azul: #234c78;
+    --celeste: #83c9f4;
+    --naranja: #ffad63;
+    --crema: #fff5df;
+    --verde: #a8d46f;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: #e0f2fc;
+    color: var(--azul);
+    text-align: center;
+    overflow-x: hidden;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+h1, h2, h3 {
+    font-family: 'Fredoka', sans-serif;
+}
+
+p {
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* =========================================
+   PORTADA DE BIENVENIDA
+========================================= */
+
+.portada {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: auto;
+    padding: 40px 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    background:
+        linear-gradient(
+            rgba(192, 231, 255, 0.65),
+            rgba(255, 255, 255, 0.15),
+            rgba(169, 216, 111, 0.45)
+        ),
+        url("imagenes/imagen2.png");
+
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    box-shadow: 0 0 40px #234c7820;
+}
+
+.portada > p {
+    position: relative;
+    z-index: 2;
+    font-size: 19px;
+    font-weight: 800;
+    background: #ffffffd9;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+
+.portada h1 {
+    position: relative;
+    z-index: 2;
+    font-size: clamp(42px, 9vw, 65px);
+    font-weight: 700;
+    line-height: 1.05;
+    color: var(--azul);
+
+    text-shadow:
+        3px 3px 0 white,
+        -2px -2px 0 white,
+        2px -2px 0 white,
+        -2px 2px 0 white;
+}
+
+.portada .personajes {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 85%;
+    max-width: 320px;
+    max-height: 40vh;
+    object-fit: contain;
+    border-radius: 25px;
+    animation: flotarBluey 3s ease-in-out infinite;
+    filter: drop-shadow(0 10px 10px #00000020);
+}
+
+/* =========================================
+   BOTÓN ABRIR INVITACIÓN
+========================================= */
+
+.sobre {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    background: var(--azul);
+    color: white;
+    border: 3px solid white;
+    border-radius: 25px;
+    padding: 18px 35px;
+
+    font-size: 18px;
+    font-weight: 800;
+
+    box-shadow: 0 7px 0 #163453;
+    animation: pulso 2s infinite;
+}
+
+.sobre span {
+    font-size: 38px;
+}
+
+.sobre:hover {
+    background: #3975ae;
+}
+
+/* =========================================
+   NUBES ANIMADAS
+========================================= */
+
+.nube {
+    position: absolute;
+    color: white;
+    font-size: 110px;
+    line-height: 1;
+    opacity: 0.85;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.n1 {
+    top: 25px;
+    left: -30px;
+    animation: nubeMovimiento 8s ease-in-out infinite alternate;
+}
+
+.n2 {
+    top: 120px;
+    right: -25px;
+    animation: nubeMovimiento 10s ease-in-out infinite alternate-reverse;
+}
+
+/* =========================================
+   CONTENIDO PRINCIPAL
+========================================= */
+
+#invitacion {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    background: var(--crema);
+    box-shadow: 0 0 40px #234c7820;
+    overflow: hidden;
+}
+
+.hero {
+    position: relative;
+    padding: 55px 20px 35px;
+    background: linear-gradient(
+        #83c9f4,
+        #d5f2ff 65%,
+        #a8d46f
+    );
+    overflow: hidden;
+}
+
+.hero > :not(.nube):not(.globos) {
+    position: relative;
+    z-index: 2;
+}
+
+.etiqueta {
+    display: inline-block;
+    background: white;
+    color: var(--azul);
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero .personajes {
+    display: block;
+    width: 75%;
+    max-width: 260px;
+    height: auto;
+    margin: 0 auto 30px;
+    border: 6px solid white;
+    border-radius: 30px;
+    box-shadow: 0 8px 20px #234c7830;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 12vw, 78px);
+    line-height: 0.95;
+    margin: 25px 0 15px;
+    color: var(--azul);
+    text-shadow: 3px 3px 0 white;
+}
+
+.hero h2 {
+    font-size: 30px;
+    color: #b65c23;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* =========================================
+   FOTO DEL CUMPLEAÑERO
+========================================= */
+
+.foto {
+    position: relative;
+    width: 190px;
+    height: 190px;
+    margin: 25px auto;
+    border: 8px solid white;
+    border-radius: 50%;
+    background: #b6def9;
+    box-shadow: 0 8px 20px #234c7830;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#fotoAlternativa {
+    font-size: 65px;
+}
+
+.foto b {
+    position: absolute;
+    right: -15px;
+    bottom: -10px;
+
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--naranja);
+    color: var(--azul);
+    border: 5px solid white;
+    border-radius: 50%;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 42px;
+}
+
+/* =========================================
+   GLOBOS
+========================================= */
+
+.globos {
+    position: absolute;
+    top: 100px;
+    right: 10px;
+    font-size: 50px;
+    animation: flotarBluey 4s infinite ease-in-out;
+    pointer-events: none;
+}
+
+/* =========================================
+   IMÁGENES DECORATIVAS
+========================================= */
+
+.imagen-cumple {
+    display: block;
+    width: 85%;
+    max-width: 320px;
+    height: auto;
+    margin: 30px auto 10px;
+    border-radius: 25px;
+    animation: flotarBluey 4s ease-in-out infinite;
+}
+
+.imagen-paisaje {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.imagen-fiesta {
+    display: block;
+    width: 85%;
+    max-width: 280px;
+    height: auto;
+    margin: 0 auto 25px;
+    border-radius: 20px;
+    animation: flotarBluey 3s ease-in-out infinite;
+}
+
+.imagen-despedida {
+    display: block;
+    width: 80%;
+    max-width: 280px;
+    height: auto;
+    margin: 0 auto 25px;
+    border-radius: 25px;
+}
+
+/* =========================================
+   TARJETAS
+========================================= */
+
+.tarjeta {
+    position: relative;
+    margin: 25px 18px;
+    padding: 35px 22px;
+    background: white;
+    border-radius: 30px;
+    border: 3px solid #c7e7fc;
+    box-shadow: 0 8px 25px #234c7812;
+}
+
+.tarjeta h2 {
+    font-size: 32px;
+    color: var(--azul);
+    margin-bottom: 18px;
+}
+
+.tarjeta h3 {
+    font-size: 22px;
+    margin: 25px 0 18px;
+}
+
+.tarjeta p {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.emoji {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   FECHA DEL CUMPLEAÑOS
+========================================= */
+
+.fecha {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    margin: 25px auto;
+}
+
+.fecha span {
+    font-weight: 800;
+    letter-spacing: 3px;
+    font-size: 17px;
+}
+
+.fecha strong {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 105px;
+    line-height: 1.1;
+    color: var(--naranja);
+    text-shadow: 3px 3px 0 var(--azul);
+}
+
+/* =========================================
+   CUENTA REGRESIVA
+========================================= */
+
+.contador {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.contador > div {
+    min-width: 0;
+    padding: 15px 4px;
+    border-radius: 15px;
+    background: var(--celeste);
+    color: var(--azul);
+    font-size: 12px;
+    font-weight: 800;
+    box-shadow: 0 4px 0 #5596c5;
+}
+
+.contador > div:nth-child(even) {
+    background: #ffd19b;
+    box-shadow: 0 4px 0 #e7a457;
+}
+
+.contador strong {
+    display: block;
+    font-family: 'Fredoka', sans-serif;
+    font-size: clamp(24px, 7vw, 36px);
+    margin-bottom: 5px;
+}
+
+#mensajeFecha {
+    font-weight: 800;
+}
+
+/* =========================================
+   UBICACIÓN Y CONFIRMACIÓN
+========================================= */
+
+.lugar {
+    background: #eff8df;
+    border-color: #b9dc8e;
+}
+
+.asistencia {
+    background: #fff0df;
+    border-color: #ffcb91;
+}
+
+.boton {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+
+    width: 100%;
+    max-width: 340px;
+    padding: 17px 15px;
+    margin-top: 15px;
+
+    background: var(--azul);
+    color: white;
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 800;
+
+    box-shadow: 0 5px 0 #173654;
+    transition: transform 0.25s ease;
+}
+
+.boton:hover {
+    transform: scale(1.04);
+}
+
+.whatsapp {
+    background: #25a85a;
+    box-shadow: 0 5px 0 #16713a;
+}
+
+/* =========================================
+   BOTÓN DE MÚSICA
+========================================= */
+
+.sonido {
+    position: fixed;
+    top: 20px;
+    right: max(15px, calc((100vw - 560px) / 2));
+    z-index: 100;
+
+    width: 52px;
+    height: 52px;
+
+    border: 3px solid white;
+    border-radius: 50%;
+    background: var(--azul);
+    color: white;
+    font-size: 25px;
+    box-shadow: 0 4px 15px #00000025;
+}
+
+.sonido[aria-pressed="true"] {
+    background: #f4a34c;
+    animation: pulso 2s infinite;
+}
+
+/* =========================================
+   DESPEDIDA
+========================================= */
+
+footer {
+    padding: 40px 20px 55px;
+    background: linear-gradient(
+        #a8d46f,
+        #d7edb4
+    );
+}
+
+footer h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 17px;
+    margin: 10px 0;
+}
+
+footer strong {
+    display: block;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+/* =========================================
+   CONFETI Y AVISOS
+========================================= */
+
+#confeti {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 999;
+}
+
+#aviso {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    max-width: 90%;
+    padding: 12px 20px;
+    background: var(--azul);
+    color: white;
+    border-radius: 20px;
+}
+
+#aviso:empty {
+    display: none;
+}
+
+/* =========================================
+   ANIMACIONES
+========================================= */
+
+@keyframes flotarBluey {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes pulso {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+@keyframes nubeMovimiento {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(50px);
+    }
+}
+
+@keyframes caer {
+    from {
+        transform: translateY(-10vh) rotate(0deg);
+    }
+
+    to {
+        transform: translateY(110vh) rotate(720deg);
+    }
+}
+
+/* =========================================
+   DISEÑO PARA CELULARES
+========================================= */
+
+@media (max-width: 480px) {
+
+    .portada {
+        padding: 30px 18px;
+        gap: 18px;
+    }
+
+    .portada .personajes {
+        max-width: 260px;
+    }
+
+    .portada h1 {
+        font-size: 46px;
+    }
+
+    .portada > p {
+        font-size: 16px;
+    }
+
+    .tarjeta {
+        margin: 20px 12px;
+        padding: 28px 15px;
+    }
+
+    .tarjeta h2 {
+        font-size: 28px;
+    }
+
+    .contador {
+        gap: 6px;
+    }
+
+    .imagen-cumple {
+        max-width: 260px;
+    }
+
+    .imagen-fiesta {
+        max-width: 230px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+}
