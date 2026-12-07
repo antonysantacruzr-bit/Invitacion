@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#83c9f4">
+
+    <meta name="description"
+          content="¡Acompáñanos a celebrar el primer añito de Renato Favian!">
+
+    <title>Renato Favian | Mi primer añito</title>
+
+    <link rel="stylesheet" href="invitacion.css">
+
+    <script src="invitacion.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- DECORACIONES ANIMADAS -->
+
+    <div id="decoraciones" aria-hidden="true"></div>
+    <div id="confeti" aria-hidden="true"></div>
+
+    <!-- MÚSICA -->
+
+    <audio id="musica"
+           src="musica/bluey.mp3"
+           loop
+           preload="auto">
+    </audio>
+
+    <!-- PORTADA -->
+
+    <section id="portada" class="portada">
+
+        <div class="nube n1">☁</div>
+        <div class="nube n2">☁</div>
+
+        <div class="globo globo1"></div>
+        <div class="globo globo2"></div>
+
+        <div class="portada-contenido">
+
+            <div class="etiqueta">
+                ⭐ ¡UNA GRAN AVENTURA! ⭐
+            </div>
+
+            <img src="imagenes/imagen4.png"
+                 class="personajes-portada"
+                 alt="Bluey y su familia">
+
+            <p class="texto-portada">
+                ¡Estás invitado a celebrar!
+            </p>
+
+            <h1>Renato<br>Favian</h1>
+
+            <div class="cinta">
+                ¡Mi primer añito!
+            </div>
+
+            <p class="frase-portada">
+                Un día lleno de juegos,
+                sonrisas y mucha diversión.
+            </p>
+
+            <button id="abrir" class="sobre">
+
+                <span class="icono-sobre">💌</span>
+
+                Abrir invitación
+
+            </button>
+
+            <p class="nota-musica">
+                🎵 Activa tu sonido para disfrutar
+                la experiencia.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- INVITACIÓN PRINCIPAL -->
+
+    <main id="invitacion" hidden>
+
+        <button id="sonido"
+                class="sonido"
+                aria-label="Activar música"
+                aria-pressed="false">
+
+            ♫
+
+        </button>
+
+
+        <!-- PRESENTACIÓN DEL CUMPLEAÑERO -->
+
+        <header class="hero">
+
+            <div class="nube n1">☁</div>
+            <div class="nube n2">☁</div>
+
+            <div class="globo globo1"></div>
+            <div class="globo globo2"></div>
+
+            <div class="etiqueta">
+                🐾 ¡ESTÁS INVITADO! 🐾
+            </div>
+
+            <img class="imagen-bluey"
+                 src="imagenes/Imagen5.webp"
+                 alt="El mundo de Bluey">
+
+            <div class="estrellas">
+                ⭐ ✨ ⭐
+            </div>
+
+            <div class="foto-renato">
+
+                <img src="imagenes/Imagen6.jpeg"
+                     alt="Renato celebrando su primer año">
+
+            </div>
+
+            <h1 class="nombre">
+                Renato<br>Favian
+            </h1>
+
+            <div class="cinta">
+                ¡Mi primer añito!
+            </div>
+
+            <p class="mensaje-principal">
+
+                Hace un añito llegué para llenar
+                de amor y alegría nuestras vidas.
+
+                <br><br>
+
+                ¡Hoy quiero celebrar esta gran
+                aventura junto a ti!
+
+            </p>
+
+            <img class="imagen-cumple"
+                 src="imagenes/Imagen1.png"
+                 alt="Bluey y Bingo celebrando un año">
+
+            <div class="huellitas">
+                🐾 🐾 🐾
+            </div>
+
+        </header>
+
+
+        <!-- FECHA DEL CUMPLEAÑOS -->
+
+        <section class="tarjeta revelar">
+
+            <div class="icono-seccion">🎉</div>
+
+            <h2>¡La gran aventura!</h2>
+
+            <p>
+                Bluey, Bingo y yo te esperamos
+                para celebrar un día muy especial.
+            </p>
+
+            <div class="fecha">
+
+                <span>SÁBADO</span>
+
+                <strong>26</strong>
+
+                <span>DICIEMBRE</span>
+
+                <div class="anio">2026</div>
+
+            </div>
+
+            <div class="hora">
+
+                <span>🕔</span>
+
+                <strong>5:00 p. m.</strong>
+
+            </div>
+
+            <h3>¿Cuánto falta para mi fiesta?</h3>
+
+            <div class="contador" role="timer">
+
+                <div>
+                    <strong id="dias">00</strong>
+                    <span>DÍAS</span>
+                </div>
+
+                <div>
+                    <strong id="horas">00</strong>
+                    <span>HORAS</span>
+                </div>
+
+                <div>
+                    <strong id="minutos">00</strong>
+                    <span>MIN</span>
+                </div>
+
+                <div>
+                    <strong id="segundos">00</strong>
+                    <span>SEG</span>
+                </div>
+
+            </div>
+
+            <p id="mensajeFecha"></p>
+
+        </section>
+
+
+        <!-- UBICACIÓN -->
+
+        <section class="tarjeta lugar revelar">
+
+            <img class="imagen-paisaje"
+                 src="imagenes/imagen2.png"
+                 alt="La casa de Bluey">
+
+            <div class="icono-seccion">📍</div>
+
+            <h2>¿Dónde será?</h2>
+
+            <p class="direccion">
+
+                Pueblo Nuevo K-22
+
+                <br>
+
+                Al costado del estadio.
+
+            </p>
+
+            <a class="boton" 
+               href="https://www.google.com/maps/search/?api=1&amp;query=-14.127838101306786, -75.70595383584318"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                📍 Ver ubicación
+
+            </a>
+
+        </section>
+
+
+        <!-- REGALO -->
+
+        <section class="tarjeta regalo revelar">
+
+            <div class="estrellas">
+                ✨ ⭐ ✨
+            </div>
+
+            <div class="regalo-animado">🎁</div>
+
+            <h2>¡NO OLVIDES<br>TU REGALO!</h2>
+
+            <p>
+
+                Tu presencia hará que mi día
+                sea aún más especial.
+
+                <br><br>
+
+                ¡Te espero con mucha ilusión!
+
+            </p>
+
+            <div class="huellitas">
+                🐾 💙 🐾
+            </div>
+
+        </section>
+
+
+        <!-- CONFIRMACIÓN DE ASISTENCIA -->
+
+        <section class="tarjeta asistencia revelar">
+
+            <img class="imagen-fiesta"
+                 src="imagenes/imagen3.png"
+                 alt="Bluey y Bingo de fiesta">
+
+            <h2>¡Confirma tu asistencia!</h2>
+
+            <p>
+
+                Me encantará compartir contigo
+                este día lleno de juegos,
+                alegría y mucha diversión.
+
+            </p>
+
+            <form id="formAsistencia">
+
+                <label for="nombreInvitado">
+
+                    👤 Nombre y apellido
+
+                </label>
+
+                <input type="text"
+                       id="nombreInvitado"
+                       placeholder="Escribe tu nombre completo"
+                       autocomplete="name"
+                       maxlength="100"
+                       required>
+
+                <label for="respuestaAsistencia">
+
+                    ¿Podrás acompañarnos?
+
+                </label>
+
+                <select id="respuestaAsistencia" required>
+
+                    <option value="" disabled selected>
+                        Selecciona una opción
+                    </option>
+
+                    <option value="si">
+                        ¡Sí, asistiré! 🎉
+                    </option>
+
+                    <option value="no">
+                        No podré asistir
+                    </option>
+
+                </select>
+
+                <div id="grupoCantidad" hidden>
+
+                    <label for="cantidadPersonas">
+
+                        👥 Cantidad de personas
+
+                    </label>
+
+                    <div class="selector-cantidad">
+
+                        <button type="button"
+                                id="menos"
+                                aria-label="Reducir cantidad">
+
+                            −
+
+                        </button>
+
+                        <input type="number"
+                               id="cantidadPersonas"
+                               value="1"
+                               min="1"
+                               max="20"
+                               required
+                               disabled>
+
+                        <button type="button"
+                                id="mas"
+                                aria-label="Aumentar cantidad">
+
+                            +
+
+                        </button>
+
+                    </div>
+
+                    <small>
+                        Inclúyete en la cantidad de personas.
+                    </small>
+
+                </div>
+
+                <button type="submit"
+                        class="boton whatsapp">
+
+                    📲 Confirmar por WhatsApp
+
+                </button>
+
+                <p id="estadoConfirmacion"
+                   role="status"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- DESPEDIDA -->
+
+        <footer class="despedida">
+
+            <div class="estrellas">
+                ⭐ 💙 ⭐
+            </div>
+
+            <img src="imagenes/imagen4.png"
+                 class="imagen-despedida"
+                 alt="La familia de Bluey">
+
+            <h2>¡No faltes!</h2>
+
+            <p>
+
+                Juntos viviremos una
+                aventura inolvidable.
+
+            </p>
+
+            <strong>Renato Favian</strong>
+
+            <div class="cinta">
+                ¡Te esperamos!
+            </div>
+
+            <p>Con mucho cariño, mi familia.</p>
+
+            <div class="huellitas">
+                🐾 💙 🐾
+            </div>
+
+        </footer>
+
+    </main>
+
+    <div id="aviso" role="status"></div>
+
+</body>
+</html>
